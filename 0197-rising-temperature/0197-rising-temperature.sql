@@ -1,11 +1,10 @@
 # Write your MySQL query statement below
 
-# w1 : today
-# w2: yesterday
+# w1:today
+# w2:yesterday
 
-SELECT w1.id
+SELECT w1.id 
 FROM Weather w1
-JOIN Weather w2
-ON DATEDIFF(w1.recordDate, w2.recordDate) = 1
+JOIN Weather w2 
+ON DATEDIFF(w1.recordDate,w2.recordDate)=1
 WHERE w1.temperature > w2.temperature;
-
